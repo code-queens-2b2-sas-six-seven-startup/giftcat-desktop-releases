@@ -7,12 +7,12 @@
 
 | Система | Файл |
 |---|---|
-| macOS, Apple Silicon (M1 и новее) | `GiftCat-<версия>-mac-arm64.dmg` |
-| macOS, Intel | `GiftCat-<версия>-mac-x64.dmg` |
+| macOS, Apple Silicon (M1 и новее) | `GiftCat-<версия>-mac-arm64-ru.dmg` (или `-en.dmg`) |
+| macOS, Intel | `GiftCat-<версия>-mac-x64-ru.dmg` (или `-en.dmg`) |
 | Windows 10/11, большинство компьютеров | `GiftCat-<версия>-win-x64.exe` |
 | Windows на ARM (Snapdragon) | `GiftCat-<версия>-win-arm64.exe` |
 
-SHA-256 каждого файла указан в описании релиза.
+`-ru` и `-en` отличаются только языком подсказок в окне образа диска. SHA-256 каждого файла указан в описании релиза.
 
 ## macOS
 
